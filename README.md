@@ -390,7 +390,7 @@ My Positioning:
 
 <a href="https://openbadgefactory.com/validator?id=fa21cceaf290e35318d291c194dfd57e23daef5f" target="_blank"><img src="https://img.shields.io/badge/FUN-Python_%3A_des_fondamentaux_aux_concepts_avanc%C3%A9s_(2026)-0055A5?style=flat-square&logo=python&logoColor=white" alt="Python : des fondamentaux aux concepts avancés du langage (2026)"></a>
 
-## Coddy Certificates — [Yevhen Ivashchenko](https://coddy.tech/user/yevhenivashchenko?via=share_profile) — Level 29 · 39 Streak · 46260 Total XP · Elite Current league
+## Coddy Certificates — [Yevhen Ivashchenko](https://coddy.tech/user/yevhenivashchenko?via=share_profile) — Level 26 · 43 Streak · 69776 Total XP · Elite Current league
 
 Data Scientist/Machine Learning
 
@@ -405,6 +405,7 @@ Data Scientist/Machine Learning
 [![Coddy Machine Learning Unsupervised Learning](https://img.shields.io/badge/Coddy-Machine%20Learning%20Unsupervised%20Learning-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-machine_learning-0MPAWW)
 [![Coddy Data Scientist](https://img.shields.io/badge/Coddy-Data%20Scientist-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-path-data_science)
 [![Coddy R Logic & Flow](https://img.shields.io/badge/Coddy-R%20Logic%20%26%20Flow-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-r-ZSoD9l)
+[![Coddy R Object Oriented Programming](https://img.shields.io/badge/Coddy-R%20Object%20Oriented%20Programming-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-r-aBpCBn)
 
 ---
 
