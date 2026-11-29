@@ -160,6 +160,12 @@ My Positioning:
 </a>
 </p>
 
+<p align="left">
+  <a href="https://drive.google.com/file/d/1MTrglrlmJsyHZ-BUDrAV80Y503bo1Cc3/view?usp=sharing" target="_blank">
+    <img src="https://img.shields.io/badge/Hugging_Face-Agents_Course:_Unit_1_(Fundamentals_of_Agents)-FFD21E?style=flat-square&logo=HuggingFace&logoColor=black" alt="Hugging Face Agents Course Unit 1 Fundamentals of Agents">
+  </a>
+</p>
+
 ### 🏅 Kaggle Courses
 
 <p align="left">
