@@ -406,6 +406,7 @@ Data Scientist/Machine Learning
 [![Coddy Data Scientist](https://img.shields.io/badge/Coddy-Data%20Scientist-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-path-data_science)
 [![Coddy R Logic & Flow](https://img.shields.io/badge/Coddy-R%20Logic%20%26%20Flow-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-r-ZSoD9l)
 [![Coddy R Object Oriented Programming](https://img.shields.io/badge/Coddy-R%20Object%20Oriented%20Programming-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-r-aBpCBn)
+[![Coddy Python Object Oriented Programming](https://img.shields.io/badge/Coddy-Python%20Object%20Oriented%20Programming-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-python-XwYOnQ)
 
 ---
 
