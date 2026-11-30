@@ -440,7 +440,13 @@ Data Structures & Algorithms
 
 ---
 
-mathematics and other
+mathematics
+
+
+
+---
+
+and other
 
 
 
