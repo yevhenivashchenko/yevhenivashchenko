@@ -448,7 +448,7 @@ mathematics
 
 and other
 
-
+[![Coddy Terminal Fundamentals](https://img.shields.io/badge/Coddy-Terminal%20Fundamentals-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-terminal-JRk84c)
 
 ---
 
