@@ -33,7 +33,7 @@ My Positioning:
 ---
 
 ### 🛠️ Tech Stack & Tools
-* **Languages**: Python, SQL, C++, Rust, Go, Ruby, R,
+* **Languages**: Python, SQL, R, C++, Rust, Go, Ruby,
 * **Frameworks/Libs**: PyTorch, TensorFlow, Pandas, NumPy
 * [![HackerRank](https://img.shields.io/badge/-HackerRank-2EC474?style=flat-square&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/profile/yevhenivashchen1)
 * [![ProjectEuler+ Rank](https://img.shields.io/badge/ProjectEuler+--Rank-1934-2EC474?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/results/projecteuler/yevhenivashchen1)
