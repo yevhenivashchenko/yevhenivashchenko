@@ -450,6 +450,7 @@ and other
 
 [![Coddy Terminal Fundamentals](https://img.shields.io/badge/Coddy-Terminal%20Fundamentals-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-terminal-JRk84c)
 [![Coddy Terminal Version Control](https://img.shields.io/badge/Coddy-Terminal%20Version%20Control-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-terminal-Mf583P)
+[![Coddy Software Engineer Learning Path](https://img.shields.io/badge/Coddy-Software%20Engineer%20Learning%20Path-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-path-software_engineer)
 
 ---
 
