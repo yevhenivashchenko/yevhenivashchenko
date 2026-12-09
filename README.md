@@ -292,6 +292,12 @@ My Positioning:
     <img src="https://img.shields.io/badge/CodeChef-Computer_Networking_80%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Computer Networking Skill Test">
   </a>
 </p>
+<a href="https://www.codechef.com/users/yevhenivashche" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-Advanced%20C++%2093%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Advanced C++ Skill Test">
+  </a>
+  <a href="https://www.codechef.com/users/yevhenivashche" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-DSA%20with%20Python%2095%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Data Structures and Algorithms with Python Skill Test">
+  </a>
 
 ### 🎓 University of Helsinki — Elements of AI
 
