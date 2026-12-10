@@ -309,7 +309,7 @@ My Positioning:
   <a href="https://drive.google.com/file/d/1EOtobQ8EUlnOs53Uj9hGRQy6dxSafZUQ/view?usp=drive_link" target="_blank">
     <img src="https://img.shields.io/badge/CodeChef-Python_83%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Python Skill Test">
   </a>
-  <a href="ВСТАВЬТЕ_ССЫЛКУ_ДЛЯ_COMPUTER_NETWORKING_80%" target="_blank">
+  <a href="https://drive.google.com/file/d/1f1Rbqfy2HXXFe_Ic9FOInCW5Bc98vuIS/view?usp=drive_link" target="_blank">
     <img src="https://img.shields.io/badge/CodeChef-Computer_Networking_80%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Computer Networking Skill Test">
   </a>
   <a href="https://drive.google.com/file/d/1t4INKSjtsHVjGZkTjRa3v5bNz_7DYYaw/view?usp=drive_link" target="_blank">
