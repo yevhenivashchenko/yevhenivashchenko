@@ -306,7 +306,7 @@ My Positioning:
   <a href="https://drive.google.com/file/d/1ACXE5XLFf-2VmA1dze8jDtPZvYKRek-0/view?usp=drive_link" target="_blank">
     <img src="https://img.shields.io/badge/CodeChef-Operating_Systems_100%25-brightgreen?style=flat-square&logo=codechef&logoColor=white" alt="Operating Systems Skill Test">
   </a>
-  <a href="ВСТАВЬТЕ_ССЫЛКУ_ДЛЯ_PYTHON_83%" target="_blank">
+  <a href="https://drive.google.com/file/d/1EOtobQ8EUlnOs53Uj9hGRQy6dxSafZUQ/view?usp=drive_link" target="_blank">
     <img src="https://img.shields.io/badge/CodeChef-Python_83%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Python Skill Test">
   </a>
   <a href="ВСТАВЬТЕ_ССЫЛКУ_ДЛЯ_COMPUTER_NETWORKING_80%" target="_blank">
