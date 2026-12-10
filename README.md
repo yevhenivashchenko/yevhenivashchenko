@@ -312,7 +312,7 @@ My Positioning:
   <a href="ВСТАВЬТЕ_ССЫЛКУ_ДЛЯ_COMPUTER_NETWORKING_80%" target="_blank">
     <img src="https://img.shields.io/badge/CodeChef-Computer_Networking_80%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Computer Networking Skill Test">
   </a>
-  <a href="ВСТАВЬТЕ_ССЫЛКУ_ДЛЯ_ADVANCED_C++_93%" target="_blank">
+  <a href="https://drive.google.com/file/d/1t4INKSjtsHVjGZkTjRa3v5bNz_7DYYaw/view?usp=drive_link" target="_blank">
     <img src="https://img.shields.io/badge/CodeChef-Advanced%20C++%2093%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Advanced C++ Skill Test">
   </a>
   <a href="https://drive.google.com/file/d/1tlhqQq8Tac2HaFNJejhAfejuva7rNIcb/view?usp=drive_link" target="_blank">
