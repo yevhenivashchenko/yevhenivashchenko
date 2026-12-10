@@ -299,6 +299,27 @@ My Positioning:
     <img src="https://img.shields.io/badge/CodeChef-DSA%20with%20Python%2095%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Data Structures and Algorithms with Python Skill Test">
   </a>
 
+  <p align="left">
+  <a href="https://drive.google.com/file/d/1ACXE5XLFf-2VmA1dze8jDtPZvYKRek-0/view?usp=drive_link" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-C++_96%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="C++ Skill Test">
+  </a>
+  <a href="https://drive.google.com/file/d/1t4INKSjtsHVjGZkTjRa3v5bNz_7DYYaw/view?usp=drive_link" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-Operating_Systems_100%25-brightgreen?style=flat-square&logo=codechef&logoColor=white" alt="Operating Systems Skill Test">
+  </a>
+  <a href="https://drive.google.com/file/d/1EOtobQ8EUlnOs53Uj9hGRQy6dxSafZUQ/view?usp=drive_link" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-Python_83%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Python Skill Test">
+  </a>
+  <a href="https://drive.google.com/file/d/1f1Rbqfy2HXXFe_Ic9FOInCW5Bc98vuIS/view?usp=drive_link" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-Computer_Networking_80%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Computer Networking Skill Test">
+  </a>
+  <a href="https://drive.google.com/file/d/1IxaAouTJu2DhE7PqQmwp5sdYZ_dIom4J/view?usp=drive_link" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-Advanced%20C++%2093%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Advanced C++ Skill Test">
+  </a>
+  <a href="https://drive.google.com/file/d/1tlhqQq8Tac2HaFNJejhAfejuva7rNIcb/view?usp=drive_link" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-DSA%20with%20Python%2095%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Data Structures and Algorithms with Python Skill Test">
+  </a>
+</p>
+
 ### 🎓 University of Helsinki — Elements of AI
 
 <p align="left">
