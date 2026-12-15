@@ -298,6 +298,9 @@ My Positioning:
     <img src="https://img.shields.io/badge/CodeChef-DSA%20with%20Python%2095%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Data Structures and Algorithms with Python Skill Test">
   </a>
 </p>
+  <a href="https://drive.google.com/file/d/1cp2ogvW6t3_1IuBs6c1GUHWkeTrs_pTM/view?usp=drive_link" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-Java_93%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Java Skill Test">
+  </a>
 
 ### 🎓 University of Helsinki — Elements of AI
 
