@@ -455,6 +455,8 @@ mathematics
 [![Coddy Pre-Algebra Factors & Fractions](https://img.shields.io/badge/Coddy-Pre--Algebra%20Factors%20%26%20Fractions-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-prealgebra-ltqGEN)
 [![Coddy Pre-Algebra Decimals, Percents & Ratios](https://img.shields.io/badge/Coddy-Pre--Algebra%20Decimals%2C%20Percents%20%26%20Ratios-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-prealgebra-PCy0mK)
 [![Coddy Pre-Algebra Expressions & Data](https://img.shields.io/badge/Coddy-Pre--Algebra%20Expressions%20%26%20Data-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-prealgebra-ljZuRP)
+[![Coddy Algebra 2 Functions & Transformations](https://img.shields.io/badge/Coddy-Algebra%202%20Functions%20%26%20Transformations-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-algebra_2-x5thHg)
+
 
 ---
 
