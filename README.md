@@ -478,6 +478,21 @@ and other
 [![Cognitive Class](https://img.shields.io/badge/Cognitive%20Class-Machine%20Learning%20with%20R-blue?style=flat-square&logo=ibm)](https://courses.cognitiveclass.ai/certificates/e17b495f0e984d23b222f39262c1b5b0)
 [![Cognitive Class](https://img.shields.io/badge/Cognitive%20Class-SQL%20and%20Relational%20Databases%20101-blue?style=flat-square&logo=ibm)](https://courses.cognitiveclass.ai/certificates/fa7980bb74774a678dd7287cd0dc25cf)
 
+## Certification uniathena
+Data Scientist/Machine Learning
+[![UniAthena Certificate 324](https://img.shields.io/badge/UniAthena-Certificate%20324-002147?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/324_1762611465_certificate.pdf)
+[![UniAthena Certificate 896](https://img.shields.io/badge/UniAthena-Certificate%20896-002147?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/896_1762611608_certificate.pdf)
+[![UniAthena Certificate 1122](https://img.shields.io/badge/UniAthena-Certificate%201122-002147?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/1122_1762687313_certificate.pdf)
+[![UniAthena Certificate 1261](https://img.shields.io/badge/UniAthena-Certificate%201261-002147?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/1261_1764291973_certificate.pdf)
+[![UniAthena Certificate 117](https://img.shields.io/badge/UniAthena-Certificate%20117-002147?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/117_1762597019_certificate.pdf)
+[![UniAthena Certificate 322](https://img.shields.io/badge/UniAthena-Certificate%20322-002147?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/322_1762600637_certificate.pdf)
+
+---
+
+and other
+
+---
+
 ### English Certificates
 
 <a href="https://pulse.transparent.com/english/result/78cfe-13a54075f" target="_blank"><img src="https://img.shields.io/badge/Transparent_PULSE-120_%2F_120_(Basic)-blue?style=flat-square" alt="Transparent PULSE 120 / 120 (Basic)"></a>
