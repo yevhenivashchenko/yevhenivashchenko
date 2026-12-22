@@ -480,12 +480,16 @@ and other
 
 ## Certification uniathena
 Data Scientist/Machine Learning
-[![UniAthena Certificate 324](https://img.shields.io/badge/UniAthena-Certificate%20324-002147?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/324_1762611465_certificate.pdf)
-[![UniAthena Certificate 896](https://img.shields.io/badge/UniAthena-Certificate%20896-002147?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/896_1762611608_certificate.pdf)
-[![UniAthena Certificate 1122](https://img.shields.io/badge/UniAthena-Certificate%201122-002147?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/1122_1762687313_certificate.pdf)
-[![UniAthena Certificate 1261](https://img.shields.io/badge/UniAthena-Certificate%201261-002147?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/1261_1764291973_certificate.pdf)
-[![UniAthena Certificate 117](https://img.shields.io/badge/UniAthena-Certificate%20117-002147?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/117_1762597019_certificate.pdf)
-[![UniAthena Certificate 322](https://img.shields.io/badge/UniAthena-Certificate%20322-002147?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/322_1762600637_certificate.pdf)
+
+## Certification uniathena
+
+[![UniAthena Basics in Machine Learning](https://img.shields.io/badge/UniAthena-Basics%20in%20Machine%20Learning-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/324_1762611465_certificate.pdf)
+[![UniAthena Basics of Artificial Intelligence: Learnings Models](https://img.shields.io/badge/UniAthena-Basics%20of%20Artificial%20Intelligence%3A%20Learnings%20Models-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/896_1762611608_certificate.pdf)
+[![UniAthena Basics of Regression Algorithm in Machine Learning](https://img.shields.io/badge/UniAthena-Basics%20of%20Regression%20Algorithm%20in%20Machine%20Learning-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/1122_1762687313_certificate.pdf)
+[![UniAthena Python for Data Science & Machine Learning](https://img.shields.io/badge/UniAthena-Python%20for%20Data%20Science%20%26%20Machine%20Learning-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/1261_1764291973_certificate.pdf)
+[![UniAthena Basics of Data Science](https://img.shields.io/badge/UniAthena-Basics%20of%20Data%20Science-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/117_1762597019_certificate.pdf)
+[![UniAthena Basics of Machine Learning Algorithms](https://img.shields.io/badge/UniAthena-Basics%20of%20Machine%20Learning%20Algorithms-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/322_1762600637_certificate.pdf)
+
 
 ---
 
