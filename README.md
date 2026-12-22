@@ -479,9 +479,6 @@ and other
 [![Cognitive Class](https://img.shields.io/badge/Cognitive%20Class-SQL%20and%20Relational%20Databases%20101-blue?style=flat-square&logo=ibm)](https://courses.cognitiveclass.ai/certificates/fa7980bb74774a678dd7287cd0dc25cf)
 
 ## Certification uniathena
-Data Scientist/Machine Learning
-
-## Certification uniathena
 
 [![UniAthena Basics in Machine Learning](https://img.shields.io/badge/UniAthena-Basics%20in%20Machine%20Learning-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/324_1762611465_certificate.pdf)
 [![UniAthena Basics of Artificial Intelligence: Learnings Models](https://img.shields.io/badge/UniAthena-Basics%20of%20Artificial%20Intelligence%3A%20Learnings%20Models-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/896_1762611608_certificate.pdf)
@@ -489,13 +486,18 @@ Data Scientist/Machine Learning
 [![UniAthena Python for Data Science & Machine Learning](https://img.shields.io/badge/UniAthena-Python%20for%20Data%20Science%20%26%20Machine%20Learning-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/1261_1764291973_certificate.pdf)
 [![UniAthena Basics of Data Science](https://img.shields.io/badge/UniAthena-Basics%20of%20Data%20Science-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/117_1762597019_certificate.pdf)
 [![UniAthena Basics of Machine Learning Algorithms](https://img.shields.io/badge/UniAthena-Basics%20of%20Machine%20Learning%20Algorithms-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/322_1762600637_certificate.pdf)
-
-
----
-
-and other
-
----
+[![UniAthena Basics of Artificial Intelligence](https://img.shields.io/badge/UniAthena-Basics%20of%20Artificial%20Intelligence-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/894_1762607695_certificate.pdf)
+[![UniAthena Basics of Strategic Analysis Models](https://img.shields.io/badge/UniAthena-Basics%20of%20Strategic%20Analysis%20Models-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/426_1774393850_certificate.pdf)
+[![UniAthena Data Structure in Python](https://img.shields.io/badge/UniAthena-Data%20Structure%20in%20Python-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/1260_1764292042_certificate.pdf)
+[![UniAthena OOPs Concept in Python](https://img.shields.io/badge/UniAthena-OOPs%20Concept%20in%20Python-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/1259_1764297420_certificate.pdf)
+[![UniAthena Functions in Python](https://img.shields.io/badge/UniAthena-Functions%20in%20Python-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/1257_1764291958_certificate.pdf)
+[![UniAthena Data Types & Statements in Python](https://img.shields.io/badge/UniAthena-Data%20Types%20%26%20Statements%20in%20Python-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/1256_1764288699_certificate.pdf)
+[![UniAthena Modules, Packages & Files in Python](https://img.shields.io/badge/UniAthena-Modules%2C%20Packages%20%26%20Files%20in%20Python-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/1258_1764284870_certificate.pdf)
+[![UniAthena Basics of NumPy](https://img.shields.io/badge/UniAthena-Basics%20of%20NumPy-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/1107_1762906351_certificate.pdf)
+[![UniAthena Basics of Pandas](https://img.shields.io/badge/UniAthena-Basics%20of%20Pandas-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/1119_1762906283_certificate.pdf)
+[![UniAthena Basics of SQL: Aggregate Functions & Joins](https://img.shields.io/badge/UniAthena-Basics%20of%20SQL%3A%20Aggregate%20Functions%20%26%20Joins-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/881_1762719699_certificate.pdf)
+[![UniAthena Basics of SQL Statements & Indexes](https://img.shields.io/badge/UniAthena-Basics%20of%20SQL%20Statements%20%26%20Indexes-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/882_1762715971_certificate.pdf)
+[![UniAthena Basics of Agents & Environments in AI](https://img.shields.io/badge/UniAthena-Basics%20of%20Agents%20%26%20Environments%20in%20AI-008080?style=flat-square&logo=academia&logoColor=white)](https://docs.uniathena.com/prod/course/certificate/895_1762611684_certificate.pdf)
 
 ### English Certificates
 
