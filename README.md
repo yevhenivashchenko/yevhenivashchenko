@@ -456,6 +456,15 @@ mathematics
 [![Coddy Pre-Algebra Decimals, Percents & Ratios](https://img.shields.io/badge/Coddy-Pre--Algebra%20Decimals%2C%20Percents%20%26%20Ratios-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-prealgebra-PCy0mK)
 [![Coddy Pre-Algebra Expressions & Data](https://img.shields.io/badge/Coddy-Pre--Algebra%20Expressions%20%26%20Data-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-prealgebra-ljZuRP)
 [![Coddy Algebra 2 Functions & Transformations](https://img.shields.io/badge/Coddy-Algebra%202%20Functions%20%26%20Transformations-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-algebra_2-x5thHg)
+[![Coddy Algebra 2 Quadratics & Complex Numbers](https://img.shields.io/badge/Coddy-Algebra%202%20Quadratics%20%26%20Complex%20Numbers-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-algebra_2-lU3E0i)
+[![Coddy Algebra 2 Polynomials & Rational Expressions](https://img.shields.io/badge/Coddy-Algebra%202%20Polynomials%20%26%20Rational%20Expressions-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-algebra_2-XE1jYM)
+[![Coddy Algebra 2 Radicals & Rational Exponents](https://img.shields.io/badge/Coddy-Algebra%202%20Radicals%20%26%20Rational%20Exponents-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-algebra_2-awIUTZ)
+[![Coddy Algebra 2 Exponentials, Logs & Sequences](https://img.shields.io/badge/Coddy-Algebra%202%20Exponentials%2C%20Logs%20%26%20Sequences-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-algebra_2-3T735B)
+[![Coddy Algebra Fundamentals](https://img.shields.io/badge/Coddy-Algebra%20Fundamentals-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-algebra-Hvf1KN)
+[![Coddy Algebra Inequalities & Absolute Value](https://img.shields.io/badge/Coddy-Algebra%20Inequalities%20%26%20Absolute%20Value-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-algebra-lzOsme)
+[![Coddy Algebra Graphs & Systems](https://img.shields.io/badge/Coddy-Algebra%20Graphs%20%26%20Systems-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-algebra-FYSkgv)
+[![Coddy Algebra Exponents & Polynomials](https://img.shields.io/badge/Coddy-Algebra%20Exponents%20%26%20Polynomials-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-algebra-81kBk1)
+[![Coddy Algebra Factoring & Quadratics](https://img.shields.io/badge/Coddy-Algebra%20Factoring%20%26%20Quadratics-blue?style=flat-square&logo=codeforces&logoColor=white)](https://coddy.tech/certifications/BDLomH-algebra-jwbpcc)
 
 
 ---
